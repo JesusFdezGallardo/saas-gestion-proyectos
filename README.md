@@ -4,7 +4,6 @@ SaaS multi-organización de tableros Kanban con arrastrar y soltar, WebSockets, 
 
 [![CI](https://github.com/JesusFdezGallardo/saas-gestion-proyectos/actions/workflows/ci.yml/badge.svg)](https://github.com/JesusFdezGallardo/saas-gestion-proyectos/actions/workflows/ci.yml)
 
-
 ## Demo
 
 **[https://kanban-5b70.onrender.com](https://kanban-5b70.onrender.com)** (cómo se publica: [`docs/despliegue.md`](docs/despliegue.md)).
@@ -41,7 +40,7 @@ Cinco pasos, unos minutos. Al final de cada uno, qué punto de la lista del curs
 | 4   | Tiempo real con WebSockets                     | `apps/api/src/realtime/` (Socket.IO), `apps/web/src/features/board/useBoardRealtime.ts` ([detalles](#tiempo-real))                                                                       | `realtime.test.ts`, e2e `realtime.spec.ts`                                  |
 | 5   | Comentarios y menciones                        | `apps/api/src/modules/comments/`, `packages/shared/src/mentions.ts`, `apps/web/src/features/comments/`                                                                                   | `comments.test.ts`, e2e `mentions.spec.ts`                                  |
 | 6   | Notificaciones en la app y por correo          | `apps/api/src/modules/notifications/`, `apps/api/src/modules/mail/` (cola, buzón, Brevo), `apps/web/src/features/notifications/`, `apps/web/src/features/mailbox/` ([detalles](#correo)) | `notifications.test.ts`, `mail.test.ts`, e2e `mentions.spec.ts`             |
-| 7   | Aplicación desplegada con demo                 | `render.yaml`, `docs/despliegue.md`, `apps/api/src/modules/demo/` (seed, botones, reinicio diario). **Pendiente de publicar**: enlace en [Demo](#demo)                                   | Lista «Verificación tras publicar» en `docs/despliegue.md`                  |
+| 7   | Aplicación desplegada con demo                 | `render.yaml`, `docs/despliegue.md`, `apps/api/src/modules/demo/` (seed, botones, reinicio diario). Publicada en Render: enlace en [Demo](#demo)                                         | Lista «Verificación tras publicar» en `docs/despliegue.md`                  |
 
 ## Arquitectura
 
